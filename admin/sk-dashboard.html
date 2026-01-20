@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SK Dashboard - Admin Panel</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Sidebar -->
+<aside class="sidebar" id="sidebar">
+  <div class="sidebar-header">
+    <h4><i class="fas fa-users me-2"></i>SK Dashboard</h4>
+    <p>Santo Domingo, Mexico</p>
+  </div>
+  
+  <ul class="sidebar-menu">
+    <li><a href="#" class="active" data-section="overview"><i class="fas fa-home"></i> Overview</a></li>
+    <li><a href="#" data-section="applications"><i class="fas fa-file-alt"></i> Scholarship Apps</a></li>
+    <li><a href="#" data-section="programs"><i class="fas fa-rocket"></i> Programs</a></li>
+    <li><a href="#" data-section="news"><i class="fas fa-newspaper"></i> News & Updates</a></li>
+    <li><a href="#" data-section="gallery"><i class="fas fa-images"></i> Gallery</a></li>
+    <li><a href="#" data-section="members"><i class="fas fa-users"></i> Members</a></li>
+    <li><a href="#" data-section="messages"><i class="fas fa-envelope"></i> Messages</a></li>
+    <li><a href="#" data-section="settings"><i class="fas fa-cog"></i> Settings</a></li>
+  </ul>
+  
+  <div class="sidebar-footer">
+    <a href="../sk-website-enhanced.html" target="_blank">
+      <i class="fas fa-external-link-alt"></i> View Website
+    </a>
+    <a href="logout.php">
+      <i class="fas fa-sign-out-alt"></i>Log out
+    </a>
+  </div>
+</aside>
+
+<!-- Mobile Menu Toggle -->
+<button class="menu-toggle" id="menuToggle">
+  <i class="fas fa-bars"></i>
+</button>
+
+<!-- Main Content -->
+<main class="main-content">
+  <!-- Top Bar -->
+  <div class="top-bar">
+    <div>
+      <h2 id="pageTitle">Dashboard Overview</h2>
+      <p class="text-muted mb-0">Welcome back, Admin!</p>
+    </div>
+    <div class="user-info">
+      <div>
+        <p class="mb-0 fw-bold">SK Chairperson</p>
+        <small class="text-muted">Administrator</small>
+      </div>
+      <div class="user-avatar">
+        <i class="fas fa-user"></i>
+      </div>
+    </div>
+  </div>
+
+  <!-- Overview Section -->
+  <div id="overviewSection">
+    <!-- Stats Cards -->
+    <div class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-icon primary">
+          <i class="fas fa-graduation-cap"></i>
+        </div>
+        <div class="stat-info">
+          <h3>42</h3>
+          <p>Pending Applications</p>
+        </div>
+      </div>
+      
+      <div class="stat-card">
+        <div class="stat-icon warning">
+          <i class="fas fa-users"></i>
+        </div>
+        <div class="stat-info">
+          <h3>523</h3>
+          <p>Active Members</p>
+        </div>
+      </div>
+      
+      <div class="stat-card">
+        <div class="stat-icon success">
+          <i class="fas fa-rocket"></i>
+        </div>
+        <div class="stat-info">
+          <h3>18</h3>
+          <p>Active Programs</p>
+        </div>
+      </div>
+      
+      <div class="stat-card">
+        <div class="stat-icon danger">
+          <i class="fas fa-envelope"></i>
+        </div>
+        <div class="stat-info">
+          <h3>27</h3>
+          <p>Unread Messages</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Content Grid -->
+    <div class="row">
+      <!-- Recent Applications -->
+      <div class="col-lg-8">
+        <div class="content-card">
+          <h5>
+            <span><i class="fas fa-file-alt me-2"></i>Recent Scholarship Applications</span>
+            <a href="#" class="btn btn-sm btn-primary">View All</a>
+          </h5>
+          
+          <table class="custom-table">
+            <thead>
+              <tr>
+                <th>Applicant Name</th>
+                <th>Level</th>
+                <th>Date Applied</th>
+                <th>Status</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Juan Dela Cruz</td>
+                <td>College</td>
+                <td>Jan 12, 2026</td>
+                <td><span class="badge-status badge-pending">Pending</span></td>
+                <td>
+                  <button class="btn-action btn-view"><i class="fas fa-eye"></i></button>
+                  <button class="btn-action btn-edit"><i class="fas fa-check"></i></button>
+                  <button class="btn-action btn-delete"><i class="fas fa-times"></i></button>
+                </td>
+              </tr>
+              <tr>
+                <td>Maria Santos</td>
+                <td>Senior High</td>
+                <td>Jan 11, 2026</td>
+                <td><span class="badge-status badge-approved">Approved</span></td>
+                <td>
+                  <button class="btn-action btn-view"><i class="fas fa-eye"></i></button>
+                  <button class="btn-action btn-edit"><i class="fas fa-check"></i></button>
+                  <button class="btn-action btn-delete"><i class="fas fa-times"></i></button>
+                </td>
+              </tr>
+              <tr>
+                <td>Pedro Reyes</td>
+                <td>Junior High</td>
+                <td>Jan 10, 2026</td>
+                <td><span class="badge-status badge-pending">Pending</span></td>
+                <td>
+                  <button class="btn-action btn-view"><i class="fas fa-eye"></i></button>
+                  <button class="btn-action btn-edit"><i class="fas fa-check"></i></button>
+                  <button class="btn-action btn-delete"><i class="fas fa-times"></i></button>
+                </td>
+              </tr>
+              <tr>
+                <td>Ana Garcia</td>
+                <td>College</td>
+                <td>Jan 9, 2026</td>
+                <td><span class="badge-status badge-approved">Approved</span></td>
+                <td>
+                  <button class="btn-action btn-view"><i class="fas fa-eye"></i></button>
+                  <button class="btn-action btn-edit"><i class="fas fa-check"></i></button>
+                  <button class="btn-action btn-delete"><i class="fas fa-times"></i></button>
+                </td>
+              </tr>
+              <tr>
+                <td>Luis Mendoza</td>
+                <td>Senior High</td>
+                <td>Jan 8, 2026</td>
+                <td><span class="badge-status badge-rejected">Rejected</span></td>
+                <td>
+                  <button class="btn-action btn-view"><i class="fas fa-eye"></i></button>
+                  <button class="btn-action btn-edit"><i class="fas fa-check"></i></button>
+                  <button class="btn-action btn-delete"><i class="fas fa-times"></i></button>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      
+      <!-- Recent Activity -->
+      <div class="col-lg-4">
+        <div class="content-card">
+          <h5><i class="fas fa-bell me-2"></i>Recent Activity</h5>
+          
+          <div class="activity-item">
+            <div class="activity-icon" style="background: #dbeafe; color: #1e40af;">
+              <i class="fas fa-user-plus"></i>
+            </div>
+            <div class="activity-content">
+              <h6>New Member Registered</h6>
+              <p>Sarah Johnson joined SK</p>
+              <span class="activity-time">2 hours ago</span>
+            </div>
+          </div>
+          
+          <div class="activity-item">
+            <div class="activity-icon" style="background: #fef3c7; color: #92400e;">
+              <i class="fas fa-file-alt"></i>
+            </div>
+            <div class="activity-content">
+              <h6>Scholarship Application</h6>
+              <p>New application from Mark Lee</p>
+              <span class="activity-time">5 hours ago</span>
+            </div>
+          </div>
+          
+          <div class="activity-item">
+            <div class="activity-icon" style="background: #d1fae5; color: #065f46;">
+              <i class="fas fa-check-circle"></i>
+            </div>
+            <div class="activity-content">
+              <h6>Program Completed</h6>
+              <p>Youth Leadership Workshop</p>
+              <span class="activity-time">1 day ago</span>
+            </div>
+          </div>
+          
+          <div class="activity-item">
+            <div class="activity-icon" style="background: #fee2e2; color: #991b1b;">
+              <i class="fas fa-exclamation-circle"></i>
+            </div>
+            <div class="activity-content">
+              <h6>Urgent Message</h6>
+              <p>Budget report pending approval</p>
+              <span class="activity-time">2 days ago</span>
+            </div>
+          </div>
+          
+          <div class="activity-item">
+            <div class="activity-icon" style="background: #e0e7ff; color: #3730a3;">
+              <i class="fas fa-calendar-check"></i>
+            </div>
+            <div class="activity-content">
+              <h6>Event Scheduled</h6>
+              <p>Clean-Up Drive on Jan 20</p>
+              <span class="activity-time">3 days ago</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Quick Actions -->
+    <div class="content-card">
+      <h5><i class="fas fa-bolt me-2"></i>Quick Actions</h5>
+      <div class="row g-3 mt-2">
+        <div class="col-md-3">
+          <button class="btn btn-primary w-100" onclick="alert('Add News feature - requires backend')">
+            <i class="fas fa-plus me-2"></i>Add News
+          </button>
+        </div>
+        <div class="col-md-3">
+          <button class="btn btn-success w-100" onclick="alert('Add Program feature - requires backend')">
+            <i class="fas fa-rocket me-2"></i>New Program
+          </button>
+        </div>
+        <div class="col-md-3">
+          <button class="btn btn-warning w-100" onclick="alert('Upload Photos feature - requires backend')">
+            <i class="fas fa-image me-2"></i>Upload Photos
+          </button>
+        </div>
+        <div class="col-md-3">
+          <button class="btn btn-info w-100" onclick="alert('Send Announcement feature - requires backend')">
+            <i class="fas fa-bullhorn me-2"></i>Announcement
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Applications Section (Hidden by default) -->
+  <div id="applicationsSection" style="display: none;">
+    <div class="content-card">
+      <h5>
+        <span><i class="fas fa-file-alt me-2"></i>All Scholarship Applications</span>
+        <div>
+          <select class="form-select form-select-sm d-inline-block w-auto me-2">
+            <option>All Status</option>
+            <option>Pending</option>
+            <option>Approved</option>
+            <option>Rejected</option>
+          </select>
+          <button class="btn btn-sm btn-primary">
+            <i class="fas fa-download me-1"></i>Export
+          </button>
+        </div>
+      </h5>
+      
+      <table class="custom-table">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Applicant Name</th>
+            <th>Email</th>
+            <th>Contact</th>
+            <th>Level</th>
+            <th>School</th>
+            <th>Date Applied</th>
+            <th>Status</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>001</td>
+            <td>Juan Dela Cruz</td>
+            <td>juan@example.com</td>
+            <td>0912-345-6789</td>
+            <td>College</td>
+            <td>UP Diliman</td>
+            <td>Jan 12, 2026</td>
+            <td><span class="badge-status badge-pending">Pending</span></td>
+            <td>
+              <button class="btn-action btn-view" title="View Details"><i class="fas fa-eye"></i></button>
+              <button class="btn-action btn-edit" title="Approve"><i class="fas fa-check"></i></button>
+              <button class="btn-action btn-delete" title="Reject"><i class="fas fa-times"></i></button>
+            </td>
+          </tr>
+          <!-- More rows would be added dynamically -->
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- Other sections would be similar with their own content -->
+  <div id="programsSection" style="display: none;">
+    <div class="content-card">
+      <h5>Programs Management</h5>
+      <p class="text-muted">Manage all SK programs and activities here.</p>
+      <button class="btn btn-primary">Add New Program</button>
+    </div>
+  </div>
+
+  <div id="newsSection" style="display: none;">
+    <div class="content-card">
+      <h5>News & Updates Management</h5>
+      <p class="text-muted">Create and manage news articles and announcements.</p>
+      <button class="btn btn-primary">Add News Article</button>
+    </div>
+  </div>
+
+  <div id="gallerySection" style="display: none;">
+    <div class="content-card">
+      <h5>Gallery Management</h5>
+      <p class="text-muted">Upload and organize photos from SK events.</p>
+      <button class="btn btn-primary">Upload Photos</button>
+    </div>
+  </div>
+
+  <div id="membersSection" style="display: none;">
+    <div class="content-card">
+      <h5>Members Directory</h5>
+      <p class="text-muted">View and manage SK members.</p>
+      <button class="btn btn-primary">Add Member</button>
+    </div>
+  </div>
+
+  <div id="messagesSection" style="display: none;">
+    <div class="content-card">
+      <h5>Messages & Inquiries</h5>
+      <p class="text-muted">View messages from the contact form.</p>
+    </div>
+  </div>
+
+  <div id="settingsSection" style="display: none;">
+    <div class="content-card">
+      <h5>Dashboard Settings</h5>
+      <p class="text-muted">Configure dashboard preferences and account settings.</p>
+      
+      <div class="row mt-4">
+        <div class="col-md-6">
+          <div class="mb-3">
+            <label class="form-label fw-bold">Barangay Name</label>
+            <input type="text" class="form-control" value="Santo Domingo, Mexico 2023">
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="mb-3">
+            <label class="form-label fw-bold">Contact Email</label>
+            <input type="email" class="form-control" value="sk.santodomingo@gmail.com">
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="mb-3">
+            <label class="form-label fw-bold">Contact Number</label>
+            <input type="tel" class="form-control" value="(02) XXX-XXXX">
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="mb-3">
+            <label class="form-label fw-bold">Office Hours</label>
+            <input type="text" class="form-control" value="Mon-Fri: 8:00 AM - 5:00 PM">
+          </div>
+        </div>
+      </div>
+      
+      <button class="btn btn-primary">Save Changes</button>
+    </div>
+  </div>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  // Navigation functionality
+  const menuLinks = document.querySelectorAll('.sidebar-menu a');
+  const sections = {
+    'overview': document.getElementById('overviewSection'),
+    'applications': document.getElementById('applicationsSection'),
+    'programs': document.getElementById('programsSection'),
+    'news': document.getElementById('newsSection'),
+    'gallery': document.getElementById('gallerySection'),
+    'members': document.getElementById('membersSection'),
+    'messages': document.getElementById('messagesSection'),
+    'settings': document.getElementById('settingsSection')
+  };
+  
+  const pageTitles = {
+    'overview': 'Dashboard Overview',
+    'applications': 'Scholarship Applications',
+    'programs': 'Programs Management',
+    'news': 'News & Updates',
+    'gallery': 'Gallery Management',
+    'members': 'Members Directory',
+    'messages': 'Messages & Inquiries',
+    'settings': 'Settings'
+  };
+  
+  menuLinks.forEach(link => {
+    link.addEventListener('click', function(e) {
+      e.preventDefault();
+      
+      // Remove active class from all links
+      menuLinks.forEach(l => l.classList.remove('active'));
+      
+      // Add active class to clicked link
+      this.classList.add('active');
+      
+      // Get section to show
+      const sectionName = this.getAttribute('data-section');
+      
+      // Hide all sections
+      Object.values(sections).forEach(section => {
+        if (section) section.style.display = 'none';
+      });
+      
+      // Show selected section
+      if (sections[sectionName]) {
+        sections[sectionName].style.display = 'block';
+      }
+      
+      // Update page title
+      document.getElementById('pageTitle').textContent = pageTitles[sectionName] || 'Dashboard';
+      
+      // Close mobile menu
+      if (window.innerWidth <= 768) {
+        document.getElementById('sidebar').classList.remove('active');
+      }
+    });
+  });
+  
+  // Mobile menu toggle
+  const menuToggle = document.getElementById('menuToggle');
+  const sidebar = document.getElementById('sidebar');
+  
+  menuToggle.addEventListener('click', function() {
+    sidebar.classList.toggle('active');
+  });
+  
+  // Action button alerts
+  document.querySelectorAll('.btn-action').forEach(btn => {
+    btn.addEventListener('click', function() {
+      const action = this.classList.contains('btn-view') ? 'View' :
+                     this.classList.contains('btn-edit') ? 'Approve' : 'Reject';
+      alert(`${action} action clicked. This requires backend functionality to process the application.`);
+    });
+  });
+  
+  // Demo notification
+  setTimeout(() => {
+    console.log('%c🎉 SK Dashboard Loaded Successfully!', 'color: #1e6435; font-size: 16px; font-weight: bold;');
+    console.log('%c⚠️ Note: This is a frontend demo. Backend integration needed for full functionality.', 'color: #f59e0b; font-size: 12px;');
+  }, 500);
+</script>
+</body>
+</html>
